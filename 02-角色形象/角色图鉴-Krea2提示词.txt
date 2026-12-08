@@ -51,6 +51,9 @@ Krea2 工作流一次会出两个版本：一个是普通的，一个是二采�
 - 生成场景图时，在上面两个 0.9 的基础上，再加：
   极光旧梦 krea2_auroraNostalgia(极光旧梦)-AURORAL-1.1.safetensors = 0.9
   也就是场景图三个 LoRA 都是 0.9：真实动漫 0.9、杰作 0.9、极光旧梦 0.9。
+- **使用极光旧梦时，提示词末尾加上：**
+  `photograph. soft even frontal fill light on the face, both eyes clearly lit and visible, no shadow crossing the face.`
+  只在用极光旧梦的时候加，不用极光旧梦的时候不加。
 
 
 - 使用英文输出完整 Krea2 提示词。

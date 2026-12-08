@@ -8,3 +8,4 @@
 1.7生图和生视频用用户默认的 ComfyUI 工作流：生图用 Krea2.json，生视频用 MiniMax_H3_Director_5070.json。
 生成角色图时 LoRA：真实动漫 0.9、杰作 0.9；生成场景图时：真实动漫 0.9、杰作 0.9、极光旧梦 0.9。
 1.8生图一次出两个版本：普通版（`krea2`）和二采再放大版（`krea2高清放大`，1920×1080），默认都用二采放大的当素材，普通版不用。
+1.9使用极光旧梦时，提示词末尾加上：photograph. soft even frontal fill light on the face, both eyes clearly lit and visible, no shadow crossing the face. 不用极光旧梦时不加。

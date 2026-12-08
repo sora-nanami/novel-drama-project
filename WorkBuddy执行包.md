@@ -44,6 +44,7 @@
 - **生图用用户默认的 ComfyUI 工作流 Krea2.json，生视频用 MiniMax_H3_Director_5070.json，不要换别的模型 / 工作流**
 - **LoRA 强度：生成角色图时，真实动漫 0.9、杰作 0.9；生成场景图时，真实动漫 0.9、杰作 0.9、极光旧梦 0.9**
 - **生图输出：一次出普通版和二采放大版，默认都用二采放大的当素材（`krea2高清放大`，1920×1080），普通版（`krea2`）不用**
+- **使用极光旧梦时，提示词末尾加上：`photograph. soft even frontal fill light on the face, both eyes clearly lit and visible, no shadow crossing the face.`**
 - **风格：高品质半写实二次元厚涂，细腻绘画质感，精致五官，丰富发丝层次，真实服装材质，电影级光影，避免低质量 3D 塑料感；不要用 3D 动漫风格**
 - **模型：Krea 2 Turbo，不要用 Midjourney 参数（不要写 --ar、--style、--s）**
 - 背景：纯白背景
@@ -79,6 +80,7 @@
 参数（告诉用户）：
 - 场景资产图：横幅 16:9，1920×1080；生图模型有限时退到 1280×720
 - 生图用 Krea2.json，LoRA：真实动漫 0.9、杰作 0.9、极光旧梦 0.9
+- 使用极光旧梦时，提示词末尾加上：photograph. soft even frontal fill light on the face, both eyes clearly lit and visible, no shadow crossing the face.
 - 生图输出默认用二采放大的当素材（`krea2高清放大`，1920×1080），普通版不用
 
 输出，分两步：
