@@ -163,3 +163,4 @@ non_diegetic_music:
 
 用户会用以上提示词生成视频，交给 ChatGPT 审查。
 WorkBuddy 不参与这一步，等用户把 ChatGPT 指出的具体问题（第几秒、哪个镜头、什么问题）发回来，再按分镜指令改对应提示词。
+
