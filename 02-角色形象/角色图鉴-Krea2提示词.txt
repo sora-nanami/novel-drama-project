@@ -23,9 +23,14 @@
 
 默认生成角色设计图鉴，一张图分 4 格，从左到右：
 正面全身、侧面全身、背面全身、右边一张近景肖像。
-**注意：左边三个全身格是没有头的，只有最右边的放大肖像才有头部。**
-左边三格只展示服装形体：无头人台 / 服装展示，没有头部、没有脸，
-不要给左边三格画头、画脸、画头发。
+**注意：左边三格不露头，但绝对不许写“人台 / mannequin”这个词。**
+- 正面、侧面两格：头部裁出画面，不露头、不露脸，
+  不要画假头、不要画空白人台头、不要画无脸人偶头，
+  只画脖子以下的身体。
+- 背面一格：只看到后脑勺 / 头发背面，不露脸，
+  同样不要画人台头。
+- **三格的手臂、手、腿、脚必须完整：手臂完整、手完整、五指完整，
+  不要截断手臂、不要没有手、不要没有手指。**
 右边一格是带头部的近景肖像：有完整的脸、发型、发色、五官、配饰。
 同一套服装、同一配色，前后一致，不换装。
 背景纯白简洁，不生成多余场景。
@@ -58,7 +63,7 @@ Krea2 工作流一次会出两个版本：一个是普通的，一个是二采�
 
 - 使用英文输出完整 Krea2 提示词。
 - 画幅：1280×720 横幅，角色设计图鉴。
-- 根据角色增加必要的负面限制，如：no extra limbs, deformed hands, inconsistent outfit, different face, low quality, 3D plastic look。
+- 根据角色增加必要的负面限制，如：no mannequin, no dummy head, no blank head, no faceless dummy, no missing hands, no truncated arms, no extra limbs, deformed hands, inconsistent outfit, different face, low quality, 3D plastic look。
 - 提示词直接可用，不堆砌无关关键词。
 - 我提供参考图时，优先保留参考图的角色特征和指定画风。
 - 我提出修改时，只改指定部分，其他已确认设计保持不变。
@@ -69,7 +74,7 @@ Krea2 工作流一次会出两个版本：一个是普通的，一个是二采�
 
 示例（图2白发角色，按上面规则写的 Krea2 提示词）：
 
-character design sheet, four panels in one image, front full-body view, side full-body view, back full-body view, and a close-up portrait on the right, the first three full-body views are headless mannequins showing only the outfit, no head, no face, no hair, only the close-up portrait on the right has a head, long white hair with bangs covering one eye, blue eyes, pale skin, black and white ruffled gothic dress with red accents, puffy sleeves, lace collar, black thigh-high stockings, red and black boots, gold hair accessory, same outfit in all views, consistent character design, high quality semi-realistic 2D thick painting, fine painting texture, exquisite facial features, rich hair layers, realistic fabric material, cinematic lighting, pure white background, no extra limbs, no deformed hands, no inconsistent outfit, no low quality 3D plastic look
+character design sheet, four panels in one image, front full-body view, side full-body view, back full-body view, and a close-up portrait on the right, the first two full-body views show the outfit only with the head cropped out of the frame, no head, no face, no mannequin, no dummy head, no blank head, complete arms, complete hands with five fingers, complete legs and feet, the back view shows only the back of the head and hair from behind, no face, complete arms and hands, only the close-up portrait on the right has a head, long white hair with bangs covering one eye, blue eyes, pale skin, black and white ruffled gothic dress with red accents, puffy sleeves, lace collar, black thigh-high stockings, red and black boots, gold hair accessory, same outfit in all views, consistent character design, high quality semi-realistic 2D thick painting, fine painting texture, exquisite facial features, rich hair layers, realistic fabric material, cinematic lighting, pure white background, no mannequin, no dummy head, no blank head, no missing hands, no truncated arms, no extra limbs, no deformed hands, no inconsistent outfit, no low quality 3D plastic look
 
 ---
 
