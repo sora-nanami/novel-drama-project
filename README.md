@@ -31,3 +31,4 @@ WorkBuddy执行包.md  给 WorkBuddy 的一步步执行包
 - 分镜 15 秒：MiniMax H3 Ref2VA，15 秒，5-6 个镜头
 
 详见 `项目说明.md`。
+
