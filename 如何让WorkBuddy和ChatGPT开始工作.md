@@ -90,7 +90,7 @@ subject_definitions → summary → retention_analysis →
 detailed_description → overall_soundscape → non_diegetic_music
 每个视频 10 秒，4-5 个镜头，六段主体用英语，
 对白原文保留中文，格式是 (S1) / (S2) + <d>[Chinese]...</d>。
-台词优化：如果 10 秒 / 15 秒视频里台词比较少，让它根据文本内容加一些恰当的网络热梗进去，贴合人物和剧情，不要改剧情走向，字数要符合镜头时长上限。
+对话紧凑：每段里面的对话排得紧凑一点，减少无台词的空档，台词之间不要留太长的间隔，字数要符合镜头时长上限。
 不要用 Seedance 2.0，不要用旧的通用格式。
 ```
 
