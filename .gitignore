@@ -1,0 +1,18 @@
+# 模型、视频、图片等大文件不要进 GitHub
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+# 但角色 / 场景资产图如果要留样例，只留 1-2 张小图，其他放本地
+outputs/
+models/
+input/
+# 系统文件
+.DS_Store
+Thumbs.db
