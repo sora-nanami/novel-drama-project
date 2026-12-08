@@ -20,7 +20,6 @@
 04-分镜/           分镜10s-MiniMaxH3、分镜15s-MiniMaxH3
 项目说明.md         全流程、参数、冲突说明
 WorkBuddy执行包.md  给 WorkBuddy 的一步步执行包
-项目上传方式.md     怎么把这个项目传到 GitHub
 ```
 
 ## 参数速查
