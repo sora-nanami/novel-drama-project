@@ -1,0 +1,68 @@
+"""单段视频体检器：被 watch.py 在任务完成后自动调用。
+
+用法：<ComfyUI python> probe.py <video.mp4> <输出目录>
+
+输出（stdout，同时由 watch.py 写进日志）：
+    时长 / 帧数 / fps / 音轨是否存在
+    每 0.5 秒的音频 RMS（dB），用来判断台词有没有进音轨、哪一段是静默
+    按相对位置抽 5 帧（2% / 32% / 52% / 77% / 98%）
+"""
+import os, sys
+
+try:
+    import av
+    import numpy as np
+except Exception as e:
+    print("PROBE_UNAVAILABLE", e)
+    sys.exit(0)
+
+
+def probe(src, outdir):
+    os.makedirs(outdir, exist_ok=True)
+    c = av.open(src)
+    vs = c.streams.video[0]
+    fps = float(vs.average_rate)
+    n = sum(1 for _ in c.decode(video=0))
+    print(f"时长 {round(n / fps, 2)}s | 帧数 {n} | fps {fps} | 大小 {round(os.path.getsize(src) / 1048576, 2)}MB")
+
+    # 音频能量
+    c2 = av.open(src)
+    auds = [s for s in c2.streams if s.type == "audio"]
+    if auds:
+        a = auds[0]
+        buf = []
+        for fr in c2.decode(audio=0):
+            buf.append(fr.to_ndarray())
+        if buf:
+            arr = np.concatenate(buf, axis=-1).reshape(-1)
+            sr = a.rate
+            win = max(1, int(sr * 0.5))
+            cells = []
+            for i in range(0, min(len(arr), sr * int(n / fps) + sr), win):
+                seg = arr[i:i + win].astype(np.float64)
+                db = 20 * np.log10(np.sqrt(np.mean(seg ** 2)) + 1e-9)
+                cells.append(f"{i / sr:.1f}:{db:.0f}")
+            print("音频", a.codec_context.name, f"{sr}Hz/{a.channels}ch", "| RMS", " ".join(cells))
+    else:
+        print("警告：没有音轨")
+
+    # 抽帧
+    fracs = [0.02, 0.32, 0.52, 0.77, 0.98]
+    want = {round(f * n / fps, 2) for f in fracs}
+    c3 = av.open(src)
+    idx = 0
+    saved = []
+    for fr in c3.decode(video=0):
+        t = idx / fps
+        for w in list(want):
+            if abs(t - w) < 0.03:
+                p = os.path.join(outdir, f"f_{t:05.2f}s.png")
+                fr.to_image().save(p)
+                saved.append(p)
+                want.discard(w)
+        idx += 1
+    print("抽帧", " ".join(os.path.basename(p) for p in saved))
+
+
+if __name__ == "__main__":
+    probe(src=sys.argv[1], outdir=sys.argv[2]) if len(sys.argv) >= 3 else print("用法: probe.py <video> <outdir>")
