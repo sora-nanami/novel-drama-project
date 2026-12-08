@@ -84,3 +84,4 @@ character design sheet, four panels in one image, front full-body view, side ful
 名字、代称、形象描述；形象描述必须包含性别、年龄、发色、发型、
 眼睛颜色、脸部特征、上身服装、下身服装、鞋子、身高、性格；
 每个人着装不一样，好分辨；不要表格。
+
