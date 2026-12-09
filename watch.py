@@ -9,6 +9,8 @@
     dlc/logs/watch-<时间戳>.log              每 30 秒一行心跳
     dlc/logs/state.json                      最新状态（对话断了也能查）
 """
+from pathlib import Path
+import re
 import json, os, subprocess, sys, time, urllib.request
 
 BASE = "http://127.0.0.1:8188"
@@ -65,17 +67,28 @@ def snapshot(pid):
         if st.get("status_str") == "error":
             return "error", st
         outs = []
-        for _, o in e.get("outputs", {}).items():
-            for k in ("videos", "gifs"):
-                for v in o.get(k, []):
-                    outs.append(os.path.join(OUT_DIR, v.get("subfolder", ""), v.get("filename", "")))
-        # 分段导出目录：时间戳目录取最新
         segs = []
-        if os.path.isdir(SEG_EXPORT):
-            dirs = sorted(os.listdir(SEG_EXPORT))
-            if dirs:
-                d = os.path.join(SEG_EXPORT, dirs[-1])
-                segs = [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.endswith(".mp4")]
+        for output in e.get("outputs", {}).values():
+            for key in ("videos", "gifs", "images"):
+                for media in output.get(key, []):
+                    filename = media.get("filename", "")
+                    if media.get("type", "output") != "output" or not filename:
+                        continue
+                    if key == "images" and not filename.lower().endswith((".mp4", ".webm", ".mov", ".mkv", ".gif")):
+                        continue
+                    path = os.path.join(OUT_DIR, media.get("subfolder", ""), filename)
+                    if path not in outs:
+                        outs.append(path)
+            # 导演台逐段列出本任务的成片；SaveVideo 可能只登记最后一段。
+            for report in output.get("text", []):
+                if not isinstance(report, str):
+                    continue
+                for line in report.splitlines():
+                    match = re.fullmatch(r"Segment \d+/\d+: mp4 saved → (.+\.mp4)", line.strip())
+                    if match:
+                        path = Path(match[1]).resolve()
+                        if path.is_relative_to(Path(SEG_EXPORT).resolve()) and str(path) not in segs:
+                            segs.append(str(path))
         return "done", {"outputs": outs, "segments": segs}
 
     pos = "running" if pid in running else ("pending" if pid in pending else "unknown")

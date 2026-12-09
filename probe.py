@@ -4,7 +4,7 @@
 
 输出（stdout，同时由 watch.py 写进日志）：
     时长 / 帧数 / fps / 音轨是否存在
-    每 0.5 秒的音频 RMS（dB），用来判断台词有没有进音轨、哪一段是静默
+    每 0.5 秒的音频 RMS（dBFS），用来判断台词有没有进音轨、哪一段是静默
     按相对位置抽 5 帧（2% / 32% / 52% / 77% / 98%）
 """
 import os, sys
@@ -30,16 +30,22 @@ def probe(src, outdir):
     auds = [s for s in c2.streams if s.type == "audio"]
     if auds:
         a = auds[0]
+        sr = a.rate
+        converter = av.AudioResampler(format="fltp", layout=a.layout.name, rate=sr)
         buf = []
-        for fr in c2.decode(audio=0):
-            buf.append(fr.to_ndarray())
+        for frame in c2.decode(audio=0):
+            buf.extend(part.to_ndarray() for part in converter.resample(frame))
+        buf.extend(part.to_ndarray() for part in converter.resample(None))
         if buf:
-            arr = np.concatenate(buf, axis=-1).reshape(-1)
-            sr = a.rate
-            win = max(1, int(sr * 0.5))
+            # 平面浮点音频形状为 (声道, 采样点)，在同一时间窗内合算各声道能量。
+            arr = np.concatenate(buf, axis=1)
+            sample_count = arr.shape[1]
+            if a.duration is not None and a.time_base is not None:
+                sample_count = min(sample_count, round(a.duration * a.time_base * sr))
+            win = max(1, round(sr * 0.5))
             cells = []
-            for i in range(0, min(len(arr), sr * int(n / fps) + sr), win):
-                seg = arr[i:i + win].astype(np.float64)
+            for i in range(0, sample_count, win):
+                seg = arr[:, i:min(i + win, sample_count)].astype(np.float64)
                 db = 20 * np.log10(np.sqrt(np.mean(seg ** 2)) + 1e-9)
                 cells.append(f"{i / sr:.1f}:{db:.0f}")
             print("音频", a.codec_context.name, f"{sr}Hz/{a.channels}ch", "| RMS", " ".join(cells))
