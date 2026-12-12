@@ -1,0 +1,26 @@
+[12:47:08] START
+[12:47:08] RUNNING elapsed=0s running=1 pending=0
+[12:47:38] RUNNING elapsed=30s running=1 pending=0
+[12:48:08] RUNNING elapsed=60s running=1 pending=0
+[12:48:38] RUNNING elapsed=90s running=1 pending=0
+[12:49:08] RUNNING elapsed=120s running=1 pending=0
+[12:49:38] RUNNING elapsed=150s running=1 pending=0
+[12:50:09] RUNNING elapsed=180s running=1 pending=0
+[12:50:39] RUNNING elapsed=210s running=1 pending=0
+[12:51:09] RUNNING elapsed=240s running=1 pending=0
+[12:51:39] RUNNING elapsed=270s running=1 pending=0
+[12:52:09] RUNNING elapsed=300s running=1 pending=0
+[12:52:39] RUNNING elapsed=330s running=1 pending=0
+[12:53:09] RUNNING elapsed=360s running=1 pending=0
+[12:53:39] RUNNING elapsed=390s running=1 pending=0
+[12:54:09] RUNNING elapsed=420s running=1 pending=0
+[12:54:39] RUNNING elapsed=450s running=1 pending=0
+[12:55:09] RUNNING elapsed=480s running=1 pending=0
+[12:55:39] RUNNING elapsed=510s running=1 pending=0
+[12:56:09] RUNNING elapsed=540s running=1 pending=0
+[12:56:39] RUNNING elapsed=570s running=1 pending=0
+[12:57:09] RUNNING elapsed=600s running=1 pending=0
+[12:57:39] RUNNING elapsed=630s running=1 pending=0
+[12:58:09] DONE
+[12:58:12] PROBE seg1 seg_0000.mp4 时长 7.25s | 帧数 174 | fps 24.0 | 大小 0.56MB || 音频 aac 32000Hz/2ch | RMS 0.0:-52 0.5:-50 1.0:-51 1.5:-50 2.0:-51 2.5:-50 3.0:-29 3.5:-44 4.0:-39 4.5:-28 5.0:-29 5.5:-38 6.0:-43 6.5:-50 7.0:-50 || 抽帧 f_00.12s.png f_02.29s.png f_03.75s.png f_05.58s.png f_07.08s.png
+[12:58:12] FRAMES_DIR check/125809_seg1

@@ -1,0 +1,281 @@
+{
+  "project": "创伤性青春期综合症（TPS）",
+  "episode": "EP001 别死，算我求你",
+  "as_of": "2026-12-12",
+  "timezone": "Asia/Hong_Kong",
+  "segments": [
+    {
+      "segment": 1,
+      "file": "EP001-V01-冷开场站台-04MP原片.mp4",
+      "sha256": "7d501ea59b601469241b9c9a7a8d78a9f893824ff6c2aefabbcb54c384fdaaa9",
+      "size": [
+        1216,
+        704
+      ],
+      "fps": 24.0,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "log": "watch-20261211_145915.log",
+      "note": "首轮批量任务的共享日志，中止前末条状态为 UNKNOWN。V01 的帧数和时长来自现存原片。"
+    },
+    {
+      "segment": 2,
+      "file": "EP001-V02-17点17分锁屏-04MP原片.mp4",
+      "sha256": "c2da1be97fc99748d889a6f3ae60d358dcb05aefe4d4020d33a7ecc5f9a3e449",
+      "size": [
+        1216,
+        704
+      ],
+      "fps": 24.0,
+      "actual_frames": 243,
+      "video_seconds": 10.125,
+      "container_seconds": 10.125,
+      "audio": "aac",
+      "log": "gen-20261211_175331.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "refine": true
+    },
+    {
+      "segment": 3,
+      "file": "EP001-V03-苦咖啡-04MP原片.mp4",
+      "sha256": "dd877d23803e2f069fee7f3145d532e2d6ce2b3803484996578872d97e7b5771",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 243,
+      "video_seconds": 10.125,
+      "container_seconds": 10.125,
+      "audio": "aac",
+      "log": "gen-20261211_184514.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "refine": false
+    },
+    {
+      "segment": 4,
+      "file": "EP001-V04-TPS热搜-04MP原片.mp4",
+      "sha256": "1a996150e28a900683cd5c05c9734f39df9cde4c1c09be98a8d9f286582128d7",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 243,
+      "video_seconds": 10.125,
+      "container_seconds": 10.125,
+      "audio": "aac",
+      "log": "watch-20261211_213250.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "frames": 243,
+      "refine": false,
+      "references": [
+        "noveldrama/tps_suying.png",
+        "noveldrama/tps_scene01.png",
+        "noveldrama/tps_scene06.png",
+        "noveldrama/tps_prop_applemilk.png",
+        "noveldrama/tps_prop_smartphone.png"
+      ],
+      "voice_references": [
+        "noveldrama/tps_suying_voice.wav"
+      ],
+      "status": "completed",
+      "verification": {
+        "visual": "咖啡罐离手后进入垃圾桶，随后切到手机列表并滑动。",
+        "voiceover_complete": true,
+        "voiceover_end_seconds": 9.5,
+        "editor_note": "生成原片中手机边框偏银，列表出现苹果缩略图和失真的文字。剪映保留界面样式，校正目标热搜词条。"
+      }
+    },
+    {
+      "segment": 5,
+      "file": "EP001-V05-论文假说-04MP原片.mp4",
+      "sha256": "1bd63b7bf37471cd5fd85d2d034a5913a29abbf2a83fc44b14676681005b573e",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 209,
+      "video_seconds": 8.708333,
+      "container_seconds": 8.708333,
+      "audio": "aac",
+      "log": "watch-20261211_222301.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "frames": 209,
+      "refine": false,
+      "references": [
+        "noveldrama/tps_suying.png",
+        "noveldrama/tps_scene01.png",
+        "noveldrama/tps_prop_paper.png",
+        "noveldrama/tps_prop_smartphone.png"
+      ],
+      "voice_references": [
+        "noveldrama/tps_suying_voice.wav"
+      ],
+      "status": "completed",
+      "verification": {
+        "visual": "点按后从列表进入论文页，后镜苏影露出浅笑。",
+        "voiceover_complete": true,
+        "voiceover_end_seconds": 5.04,
+        "continuity_note": "V4 末尾单手持机、列表带缩略图，V5 开头变为双手持机和偏文字的列表。"
+      }
+    },
+    {
+      "segment": 6,
+      "file": "EP001-V06-苏影自嘲-04MP成片.mp4",
+      "sha256": "9fd0d761107ae62a3fb6a89bb2161a86f40e1620901e4a6e14eed4ed08796a9c",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 243,
+      "video_seconds": 10.125,
+      "container_seconds": 10.125,
+      "audio": "aac",
+      "log": "watch-20261212_112516.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "frames": 243,
+      "refine": false,
+      "status": "completed",
+      "verification": {
+        "generated_frames": 243,
+        "padded_frames": 0,
+        "audio_verified_copy": true,
+        "visual_sample_count": 12,
+        "continued_from_v05": true,
+        "gaze_lifts_near_second": 8.0,
+        "mouth_motion": "Slightly parted near the end with no obvious speech articulation in the reviewed frames"
+      }
+    },
+    {
+      "segment": 7,
+      "file": "EP001-V07-少女向前-04MP原片.mp4",
+      "sha256": "b9c05a6d81bf4a11c1653803fc431136f020dada895c3eb51a6e23d1da181fb0",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 243,
+      "video_seconds": 10.125,
+      "container_seconds": 10.125,
+      "audio": "aac",
+      "log": "watch-20261212_114621.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "frames": 243,
+      "refine": false,
+      "references": [
+        "noveldrama/tps_suying.png",
+        "noveldrama/tps_uniformgirl.png",
+        "noveldrama/tps_scene01.png",
+        "noveldrama/tps_phone_1725.png"
+      ],
+      "voice_references": [
+        "noveldrama/tps_suying_voice.wav"
+      ],
+      "status": "completed",
+      "verification": {
+        "voiceover_complete": true,
+        "voiceover_end_seconds": 5.84,
+        "visual": "17:25 锁屏，伊织提包向左出画，苏影随后低头。",
+        "continuity_note": "站台没有旁白所说的后退人群。手机由双手转为右手持机。"
+      }
+    },
+    {
+      "segment": 8,
+      "file": "EP001-V08-第一次回溯-04MP原片.mp4",
+      "sha256": "dfa0289c236b04c8fb502507d48315b8e02533fc7374c4de7e13ea89f1ef66ff",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 209,
+      "video_seconds": 8.708333,
+      "container_seconds": 8.708333,
+      "audio": "aac",
+      "log": "watch-20261212_122212.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "frames": 209,
+      "refine": false,
+      "references": [
+        "noveldrama/tps_suying.png",
+        "noveldrama/tps_uniformgirl.png",
+        "noveldrama/tps_scene01.png",
+        "noveldrama/tps_phone_1717.png"
+      ],
+      "voice_references": [
+        "noveldrama/tps_suying_voice.wav"
+      ],
+      "status": "completed",
+      "verification": {
+        "voiceover_complete": true,
+        "voiceover_end_seconds": 8.14,
+        "visual": "锁屏17:17和两条通知，苏影捂胸后退，伊织在右侧看手机。",
+        "continuity_note": "粉色表情浮在手机上方，末尾两人对视，苏影有张嘴动作。"
+      }
+    },
+    {
+      "segment": 9,
+      "file": "EP001-V09-第二次回溯-04MP原片.mp4",
+      "sha256": "360d968f317c83d07fbb0162b7b233bdf7c1d5a3c802d7a9b7b0746ff4aee82e",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 174,
+      "video_seconds": 7.25,
+      "container_seconds": 7.292,
+      "audio": "aac",
+      "log": "watch-20261212_124708.log",
+      "canvas": [
+        832,
+        480
+      ],
+      "frames": 175,
+      "refine": false,
+      "references": [
+        "noveldrama/tps_suying.png",
+        "noveldrama/tps_scene01.png",
+        "noveldrama/tps_phone_1725.png",
+        "noveldrama/tps_phone_1717.png"
+      ],
+      "voice_references": [],
+      "status": "completed",
+      "verification": {
+        "video_frames": 174,
+        "video_duration": 7.25,
+        "audio_duration": 7.292,
+        "visual": "左手持机。第77帧仍为17:25，第78帧反光遮挡，第79帧恢复17:17。",
+        "audio": "约3.2秒起出现连续三声高频提示音，4.2秒后出现第二段声音。切换时低频震动不明显。",
+        "review": "保留原片，视频流比计划短一帧。"
+      }
+    }
+  ]
+}

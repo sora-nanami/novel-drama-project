@@ -1,0 +1,40 @@
+[11:46:21] START
+[11:46:21] RUNNING elapsed=0s running=1 pending=0
+[11:46:51] RUNNING elapsed=30s running=1 pending=0
+[11:47:21] RUNNING elapsed=60s running=1 pending=0
+[11:47:51] RUNNING elapsed=90s running=1 pending=0
+[11:48:21] RUNNING elapsed=120s running=1 pending=0
+[11:48:52] RUNNING elapsed=150s running=1 pending=0
+[11:49:22] RUNNING elapsed=180s running=1 pending=0
+[11:49:52] RUNNING elapsed=210s running=1 pending=0
+[11:50:22] RUNNING elapsed=240s running=1 pending=0
+[11:50:52] RUNNING elapsed=270s running=1 pending=0
+[11:51:22] RUNNING elapsed=300s running=1 pending=0
+[11:51:52] RUNNING elapsed=330s running=1 pending=0
+[11:52:22] RUNNING elapsed=360s running=1 pending=0
+[11:52:52] RUNNING elapsed=390s running=1 pending=0
+[11:53:22] RUNNING elapsed=421s running=1 pending=0
+[11:53:52] RUNNING elapsed=451s running=1 pending=0
+[11:54:22] RUNNING elapsed=481s running=1 pending=0
+[11:54:52] RUNNING elapsed=511s running=1 pending=0
+[11:55:22] RUNNING elapsed=541s running=1 pending=0
+[11:55:52] RUNNING elapsed=571s running=1 pending=0
+[11:56:22] RUNNING elapsed=601s running=1 pending=0
+[11:56:52] RUNNING elapsed=631s running=1 pending=0
+[11:57:22] RUNNING elapsed=661s running=1 pending=0
+[11:57:52] RUNNING elapsed=691s running=1 pending=0
+[11:58:23] RUNNING elapsed=721s running=1 pending=0
+[11:58:53] RUNNING elapsed=751s running=1 pending=0
+[11:59:23] RUNNING elapsed=781s running=1 pending=0
+[11:59:53] RUNNING elapsed=811s running=1 pending=0
+[12:00:23] RUNNING elapsed=841s running=1 pending=0
+[12:00:53] RUNNING elapsed=871s running=1 pending=0
+[12:01:23] RUNNING elapsed=901s running=1 pending=0
+[12:01:53] RUNNING elapsed=931s running=1 pending=0
+[12:02:23] RUNNING elapsed=961s running=1 pending=0
+[12:02:53] RUNNING elapsed=991s running=1 pending=0
+[12:03:23] RUNNING elapsed=1021s running=1 pending=0
+[12:03:53] RUNNING elapsed=1051s running=1 pending=0
+[12:04:23] DONE
+[12:04:23] PROBE seg1 seg_0000.mp4 PROBE_SKIP (缺 probe.py 或解释器)
+[12:04:23] FRAMES_DIR check/120423_seg1

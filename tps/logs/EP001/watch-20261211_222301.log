@@ -1,0 +1,32 @@
+[22:23:01] START
+[22:23:01] RUNNING elapsed=0s running=1 pending=0
+[22:23:31] RUNNING elapsed=30s running=1 pending=0
+[22:24:01] RUNNING elapsed=60s running=1 pending=0
+[22:24:31] RUNNING elapsed=90s running=1 pending=0
+[22:25:01] RUNNING elapsed=120s running=1 pending=0
+[22:25:31] RUNNING elapsed=150s running=1 pending=0
+[22:26:02] RUNNING elapsed=180s running=1 pending=0
+[22:26:32] RUNNING elapsed=210s running=1 pending=0
+[22:27:02] RUNNING elapsed=240s running=1 pending=0
+[22:27:32] RUNNING elapsed=271s running=1 pending=0
+[22:28:02] RUNNING elapsed=301s running=1 pending=0
+[22:28:32] RUNNING elapsed=331s running=1 pending=0
+[22:29:03] RUNNING elapsed=361s running=1 pending=0
+[22:29:33] RUNNING elapsed=391s running=1 pending=0
+[22:30:03] RUNNING elapsed=421s running=1 pending=0
+[22:30:33] RUNNING elapsed=452s running=1 pending=0
+[22:31:03] RUNNING elapsed=482s running=1 pending=0
+[22:31:33] RUNNING elapsed=512s running=1 pending=0
+[22:32:03] RUNNING elapsed=542s running=1 pending=0
+[22:32:33] RUNNING elapsed=572s running=1 pending=0
+[22:33:03] RUNNING elapsed=602s running=1 pending=0
+[22:33:33] RUNNING elapsed=632s running=1 pending=0
+[22:34:03] RUNNING elapsed=662s running=1 pending=0
+[22:34:34] RUNNING elapsed=692s running=1 pending=0
+[22:35:04] RUNNING elapsed=722s running=1 pending=0
+[22:35:34] RUNNING elapsed=752s running=1 pending=0
+[22:36:04] RUNNING elapsed=782s running=1 pending=0
+[22:36:34] RUNNING elapsed=812s running=1 pending=0
+[22:37:04] DONE
+[22:37:04] PROBE seg1 seg_0000.mp4 PROBE_SKIP (缺 probe.py 或解释器)
+[22:37:04] FRAMES_DIR check/223704_seg1
