@@ -1,0 +1,40 @@
+[14:48:17] START
+[14:48:17] RUNNING elapsed=0s running=1 pending=0
+[14:48:47] RUNNING elapsed=30s running=1 pending=0
+[14:49:17] RUNNING elapsed=60s running=1 pending=0
+[14:49:47] RUNNING elapsed=90s running=1 pending=0
+[14:50:17] RUNNING elapsed=120s running=1 pending=0
+[14:50:47] RUNNING elapsed=150s running=1 pending=0
+[14:51:17] RUNNING elapsed=180s running=1 pending=0
+[14:51:47] RUNNING elapsed=210s running=1 pending=0
+[14:52:17] RUNNING elapsed=240s running=1 pending=0
+[14:52:48] RUNNING elapsed=270s running=1 pending=0
+[14:53:18] RUNNING elapsed=300s running=1 pending=0
+[14:53:48] RUNNING elapsed=330s running=1 pending=0
+[14:54:18] RUNNING elapsed=360s running=1 pending=0
+[14:54:48] RUNNING elapsed=390s running=1 pending=0
+[14:55:18] RUNNING elapsed=420s running=1 pending=0
+[14:55:48] RUNNING elapsed=450s running=1 pending=0
+[14:56:18] RUNNING elapsed=480s running=1 pending=0
+[14:56:48] RUNNING elapsed=511s running=1 pending=0
+[14:57:18] RUNNING elapsed=541s running=1 pending=0
+[14:57:48] RUNNING elapsed=571s running=1 pending=0
+[14:58:18] RUNNING elapsed=601s running=1 pending=0
+[14:58:48] RUNNING elapsed=631s running=1 pending=0
+[14:59:18] RUNNING elapsed=661s running=1 pending=0
+[14:59:48] RUNNING elapsed=691s running=1 pending=0
+[15:00:18] RUNNING elapsed=721s running=1 pending=0
+[15:00:48] RUNNING elapsed=751s running=1 pending=0
+[15:01:18] RUNNING elapsed=781s running=1 pending=0
+[15:01:48] RUNNING elapsed=811s running=1 pending=0
+[15:02:19] RUNNING elapsed=841s running=1 pending=0
+[15:02:49] RUNNING elapsed=871s running=1 pending=0
+[15:03:19] RUNNING elapsed=901s running=1 pending=0
+[15:03:49] RUNNING elapsed=931s running=1 pending=0
+[15:04:19] RUNNING elapsed=961s running=1 pending=0
+[15:04:49] RUNNING elapsed=991s running=1 pending=0
+[15:05:19] RUNNING elapsed=1022s running=1 pending=0
+[15:05:49] RUNNING elapsed=1052s running=1 pending=0
+[15:06:19] DONE
+[15:06:20] PROBE
+[15:06:20] FRAMES_DIR

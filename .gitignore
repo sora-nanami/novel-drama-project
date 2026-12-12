@@ -17,3 +17,23 @@ input/
 .DS_Store
 Thumbs.db
 
+
+# Private production data
+*.wav
+*.mp3
+*.flac
+*.webp
+*.webm
+*.mkv
+*.env
+.env*
+__pycache__/
+*.pyc
+_history/
+tps/*
+!tps/logs/
+tps/logs/*
+!tps/logs/EP001/
+tps/logs/EP001/*
+!tps/logs/EP001/EP001.json
+!tps/logs/EP001/进度.md

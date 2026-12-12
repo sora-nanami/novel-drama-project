@@ -17,7 +17,7 @@
 4. 奇幻角色突出种族特征，如兽耳、尾巴、角、翅膀等。
 
 
-高品质半写实二次元厚涂，细腻绘画质感，精致五官，丰富发丝层次，
+写实日剧摄影，保留自然肤质、五官比例与发丝层次，
 真实服装材质，电影级光影，避免低质量 3D 塑料感。
 
 
@@ -49,19 +49,8 @@ Krea2 工作流一次会出两个版本：一个是普通的，一个是二采�
 【生图工作流和 LoRA（ComfyUI，用用户默认工作流，不要换别的模型）】
 - 生图工作流：Krea2.json（Krea 2 Turbo 生参考图）
 - 生视频工作流：MiniMax_H3_Director_5070.json（MiniMax H3 Director 参考主体生视频）
-- 生成角色图时，LoRA 强度：
-  真实动漫 Krea_2_in_real_krea2_3320272_epoch_20.safetensors = 0.9
-  杰作 krea2-masterpieces-v51.safetensors = 0.9
-  其余 LoRA 强度 0，不用。
-- 生成场景图时，在上面两个 0.9 的基础上，再加：
-  极光旧梦 krea2_auroraNostalgia(极光旧梦)-AURORAL-1.1.safetensors = 0.9
-  也就是场景图三个 LoRA 都是 0.9：真实动漫 0.9、杰作 0.9、极光旧梦 0.9。
-- **使用极光旧梦时，提示词末尾加上：**
-  `photograph. soft even frontal fill light on the face, both eyes clearly lit and visible, no shadow crossing the face.`
-  只在用极光旧梦的时候加，不用极光旧梦的时候不加。
+- 按已选写实样片加载配置，人物与场景保持同一摄影风格。
 
-
-- 使用英文输出完整 Krea2 提示词。
 - 画幅：1280×720 横幅，角色设计图鉴。
 - 根据角色增加必要的负面限制，如：no mannequin, no dummy head, no blank head, no faceless dummy, no missing hands, no truncated arms, no extra limbs, deformed hands, inconsistent outfit, different face, low quality, 3D plastic look。
 - 提示词直接可用，不堆砌无关关键词。
@@ -74,7 +63,7 @@ Krea2 工作流一次会出两个版本：一个是普通的，一个是二采�
 
 示例（图2白发角色，按上面规则写的 Krea2 提示词）：
 
-character design sheet, four panels in one image, front full-body view, side full-body view, back full-body view, and a close-up portrait on the right, the first three full-body views show the outfit only with empty blank white space left above the neck, head area is empty blank space, do not crop the image at the top, do not cut off at the chin or neck, body starts below the empty space, no head, no face, no mannequin, no dummy head, no blank head, complete arms, complete hands with five fingers, complete legs and feet, only the close-up portrait on the right has a head, long white hair with bangs covering one eye, blue eyes, pale skin, black and white ruffled gothic dress with red accents, puffy sleeves, lace collar, black thigh-high stockings, red and black boots, gold hair accessory, same outfit in all views, consistent character design, high quality semi-realistic 2D thick painting, fine painting texture, exquisite facial features, rich hair layers, realistic fabric material, cinematic lighting, pure white background, no mannequin, no dummy head, no blank head, no missing hands, no truncated arms, no extra limbs, no deformed hands, no inconsistent outfit, no low quality 3D plastic look
+character design sheet, four panels in one image, front full-body view, side full-body view, back full-body view, and a close-up portrait on the right, the first three full-body views show the outfit only with empty blank white space left above the neck, head area is empty blank space, do not crop the image at the top, do not cut off at the chin or neck, body starts below the empty space, no head, no face, no mannequin, no dummy head, no blank head, complete arms, complete hands with five fingers, complete legs and feet, only the close-up portrait on the right has a head, long white hair with bangs covering one eye, blue eyes, pale skin, black and white ruffled gothic dress with red accents, puffy sleeves, lace collar, black thigh-high stockings, red and black boots, gold hair accessory, same outfit in all views, consistent character design, live-action costume photography, natural skin texture, exquisite facial features, rich hair layers, realistic fabric material, cinematic lighting, pure white background, no mannequin, no dummy head, no blank head, no missing hands, no truncated arms, no extra limbs, no deformed hands, no inconsistent outfit, no low quality 3D plastic look
 
 ---
 

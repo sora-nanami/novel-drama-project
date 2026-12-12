@@ -1,58 +1,51 @@
-MiniMax H3 分镜模板（10 秒）
+MiniMax H3 · Ref2VA · 10 秒分镜
 
-任务
-把已选的剧本段落拆成可连续剪辑的视频片段。保留关键情节、人物意图、因果和已定对白。把适合用画面或声音交代的叙述转成镜头；确需改编或省略的情节在生成提示词之外交代。
+工作原则
+先读同目录 SKILL.md 和项目定稿。确定「观众看见什么才相信这场戏发生了」。沿用定稿剧本和已确认画风，TPS 使用低饱和写实日剧风。一次生成整段，靠内部切点管理信息。机位说清能拍到的内容，避免把不可见的动作写进胸像镜头。
+围绕一次转变安排 1–3 镜。安静反应可单镜保留，复杂的动作与反应可分镜。常用 175、192、209、226、243 帧。只有一句短对白时按实际需要缩短，避免把开场留成静止。
 
-时长与镜头
-默认约 10 秒。先确定一个明确的叙事节拍，再从 1–4 镜中按需要选。一次递物、一个反应或一句独白可以用单镜完成。动作与对白偏多时，优先分到下一个片段；剧情信息少时，可在当前模式支持范围内缩短。
-先扣除停顿、口型和关键动作时间，再用有效发声窗口估算台词。中文常速可按约 4 字/秒起估，数字、语气、换气以实际读一遍的时间为准。参考值可随角色和场面调节。台词超时可缩短经允许的叙述、跨镜保留整句声音，或把情节拆段。
-片段长度以导入界面的实际帧数 ÷ 帧率为准。首镜从片头开始，后续切点使用 mm:ss.mmm，并按实际时长递增。段尾给关键动作的结果留出可剪的画面。
+编写次序
+1. 按段号登记来源、上段实拍末态、画左与画右、持物手、要留下的最后姿态。镜头若独立就说明断开原因。构图图、人物图和道具图分别标用途。每段需要多少图就挂多少图，避免带入无关人物。
+2. 先为每句口播写出起止帧，再放入视线和动作。普通问答试留 0.3–0.8 秒，思考给 1–1.5 秒。听者只在触发词出现后反应。嘴部放松到开口，收音后合嘴。旁白与画内人物的嘴分开处理。时长不够先调整切点或段长。
+3. 选择最少的有效镜头。每镜记录「起始画面 → 触发 → 可见动作 → 结束画面」。持续动作可跨切点，切后从动作进行处继续。音效只起一次。文字、钟表、通知与精确跳时另列后期说明。
+4. H3 输入从 subject_definitions 到 non_diegetic_music。标题、剪辑时码、验收问题留在正文外。首镜 At 00:00.000；其余镜头严格递增，不能超过片长。固定 S 编号跟人走。按本段首次出声排序挂 <Audio N>，音色只供参考。无对白移除音色。图片、音频、视频各自从 1 编号。纯文生或强制首尾帧须另用相应工作流。
 
-安排动作与连戏
-- 画风取项目当前定稿，开头用一句英文写明媒介、光色和材质。统一匹配所挂资产和当前段落，具体景别、光线、运镜写给确实需要的镜头。
-- 每镜先交代一个主要任务。按「何事触发、角色在做什么、动作如何落定」写。给视线、重心、表情转变或二人反应留出时间，优先写当前景别里真正看得见的变化。
-- 先定机位、人物朝向和道具在哪只手，再写运动。用前镜末态与后镜开态核对站位、视线、动作、物件、光向和时间。闪回、时间跳变或有意越轴时交代明确的剪辑信号。
-- 对话按人物关系选固定双人镜、过肩或反应镜。重要停顿可以留给呼吸、听声或判断。只在信息、视角或情绪有变化时安排切镜、运镜或特效。
-- 必须精确可读的时间、屏幕文字，或必须等某物完全离场后才出现的效果，优先在后期制作。生成段交付稳定的干净底片，后期说明单列触发条件。
+以下为原创演示。可替换场景、映射名、人物、台词和时间。此例为最终导入版；保存到本项目分镜源文件时，脚本按 (S编号) 自动补音色标签。
 
-模式与参考
-- 挂角色、场景、道具、音频或视频参考时，优先按项目工作流使用 Ref2VA 六段。纯文生、首帧或首尾帧模式应按实际所选工作流用三段，即 integrated_multimodal_description、overall_soundscape、non_diegetic_music。需要精确首尾构图时先核对模式能力；全参考模式里的构图图按参考来用。
-- 图片、视频、音频各自按挂载顺序从 1 编号。角色或场景图在 <Subject N> 定义中引用对应 <Picture N>，并注明控制外貌、服装或场景布局。只有图片本身承担构图、关键帧或分镜参考时，才独立写一行 <Picture N>，标出它对应的镜头。
-- <Subject N> 在本段内一项一义。retention_analysis 按当前镜头写保留范围，外貌、服装、位置和姿势分别按需要绑定。角色音色若挂参考音频，使用 <Audio N> 和该角色固定说话人编号，音频的用途为音色参考。
+示例　她为什么突然停住
 
-对白与声音
-- 说话人编号跟人走，例如同一角色在整段始终用 (S1)，镜号使用 [Shot N]。首次说话前交代角色和可听见的演法，后续沿用编号。画外旁白按 off-screen voiceover 处理；正脸入画且未在说话的角色保持自然闭嘴。
-- 中文对白用 <d>[Chinese] 台词正文</d>，角色编号、语气、动作和时间写在标签外面。每句标注一次。跨镜续念时说明声音连续经过切点。
-- overall_soundscape 写环境底声、动作声和呼吸等非语言声。non_diegetic_music 写供观众听见的配乐，或填 N/A。用一个贯穿段落的底声组织切镜，重要台词时控制音效和配乐的音量。
-
-输出
-给每段一个【视频 N】标题。标题同一行可列参考素材顺序；时长、生成参数和后期项单列为制作信息，提交时只复制对应模式的正文。六段标题与描写用英文，台词保留原语种。以下为 10 秒 Ref2VA 示例，时长和镜数按实际需要调整。
-
-【视频 1】参考图：<Picture 1> 男主｜<Picture 2> 女主｜<Picture 3> 贩卖机角落
+参考图顺序　苏影图鉴、伊织图鉴、世田谷站台候车区、伊织书包。音色顺序　伊织 S2、苏影 S1。
+成片 00:00.000–00:10.125 · 243 帧 / 24 fps · 10.125 秒
+V 示例 A　开场男左女右，书包在她右手。帧号从零起算。
+0–71　她刚要走，停下来问。看清她尚未松开的手。
+72–143　他说到「明天」时，她的手才停住。回答保持连续。
+144–242　用她松开手指、重新抬眼结束。下段从对视接入。
 
 subject_definitions:
-<Subject 1> is the adult man from <Picture 1>; retain his face and navy coat.
-<Subject 2> is the adult woman from <Picture 2>; retain her face, hair and dark jacket.
-<Subject 3> is the vending-machine corner from <Picture 3>, with the machine behind the actors and the walkway open.
+<Subject 1> is the man from <Picture 1> on the left, wearing a navy blazer.
+<Subject 2> is the woman from <Picture 2> on the right, holding the brown satchel from <Picture 4> in her right hand.
+<Subject 3> is the covered platform from <Picture 3>, lit by cool evening light.
 
 summary:
-[reference generation] The man offers a warm drink. The woman hesitates, then accepts it.
+[reference generation] A promise to return changes her mind about leaving.
 
 retention_analysis:
-<Subject 1> (appears in [Shot 1]): fully_preserved - keep his face and navy coat.
-<Subject 2> (appears in [Shot 1] and [Shot 2]): fully_preserved - keep her face, hairstyle and jacket.
-<Subject 3> (appears in [Shot 1]): partially_preserved - keep the machine placement and direction of its light.
+<Subject 1> stays on the left in [Shot 1] and speaks through the cut.
+<Subject 2> keeps her fingers curled around the handle in [Shot 1] until the reply. Match her rightward position in [Shot 2].
+<Subject 3> retains the same gray pillar behind the woman in both shots.
 
 detailed_description:
-Grounded live-action look for this example, with muted color and practical dusk light.
-[Shot 1] Static medium two-shot. <Subject 1> stands at frame left, facing <Subject 2> at frame right. <Subject 3> lights them from behind. The man raises a warm can in his right hand and holds it between them. During a short pause, the woman looks at the drink, then at the man. She (S2) asks: <d>[Chinese] 给我的？</d>
-[Shot 2] At 00:05.500, cut to a medium close-up of the woman. The man (S1) answers off screen: <d>[Chinese] 趁热喝。</d> The can enters from frame left, still held by his right hand. She takes it with her right hand and holds it still.
+Natural live-action drama with muted colors. Only the current speaker articulates the line.
+[Shot 1] At 00:00.000, locked hip-up two-shot. She shifts her weight to leave, then turns her eyes back to him. He waits with his mouth at rest.
+The woman (S2) using <Audio 1> as voice reference, softly on camera from 00:00.650 to 00:03.100: <d>[Chinese] 你还会来这儿吗？</d>
+The man (S1) using <Audio 2> as voice reference, calmly on camera from 00:03.700 to 00:06.350: <d>[Chinese] 明天，我还在这儿等你。</d>
+On the word for tomorrow, her right hand stops swinging. Her grip eases while the handle remains in her palm.
+[Shot 2] At 00:06.000, cut to her listening face. His last syllables continue off screen. She blinks once, meets his eyes to screen left and stays silent.
 
 overall_soundscape:
-A vending-machine hum and light evening traffic under the dialogue.
+Soft platform air, a single leather creak and uninterrupted speech across the cut.
 
 non_diegetic_music:
 N/A
 
-交付前核对
-实际时长和切点一一对应；每个关键动作有清楚的结果；相邻镜头的人、手、道具和机位能接上；说话人编号和参考槽位能对上；实际发声窗口留得够；后期文字和严格时序效果已单列。
+验收　帧 88 之前她是否还在等答案？握把是否看得见？帧 144 切走后有没有重复播音或听者开口？末态可否接下一句？

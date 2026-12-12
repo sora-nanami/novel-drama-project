@@ -14,7 +14,7 @@ try:
     import numpy as np
 except Exception as e:
     print("PROBE_UNAVAILABLE", e)
-    sys.exit(0)
+    sys.exit(2)
 
 
 def probe(src, outdir):
@@ -25,6 +25,8 @@ def probe(src, outdir):
     n = sum(1 for _ in c.decode(video=0))
     print(f"时长 {round(n / fps, 2)}s | 帧数 {n} | fps {fps} | 大小 {round(os.path.getsize(src) / 1048576, 2)}MB")
 
+    if n == 0: raise ValueError("empty video")
+    c.close()
     # 音频能量
     c2 = av.open(src)
     auds = [s for s in c2.streams if s.type == "audio"]
@@ -36,6 +38,7 @@ def probe(src, outdir):
         for frame in c2.decode(audio=0):
             buf.extend(part.to_ndarray() for part in converter.resample(frame))
         buf.extend(part.to_ndarray() for part in converter.resample(None))
+        if not buf: raise ValueError("empty audio")
         if buf:
             # 平面浮点音频形状为 (声道, 采样点)，在同一时间窗内合算各声道能量。
             arr = np.concatenate(buf, axis=1)
@@ -50,8 +53,9 @@ def probe(src, outdir):
                 cells.append(f"{i / sr:.1f}:{db:.0f}")
             print("音频", a.codec_context.name, f"{sr}Hz/{a.channels}ch", "| RMS", " ".join(cells))
     else:
-        print("警告：没有音轨")
+        raise ValueError("没有音轨")
 
+    c2.close()
     # 抽帧
     fracs = [0.02, 0.32, 0.52, 0.77, 0.98]
     want = {round(f * n / fps, 2) for f in fracs}
@@ -59,6 +63,8 @@ def probe(src, outdir):
     idx = 0
     saved = []
     for fr in c3.decode(video=0):
+        if idx<6 or idx>=n-6:
+            fr.to_image().save(os.path.join(outdir, f"edge_{idx:04d}.png"))
         t = idx / fps
         for w in list(want):
             if abs(t - w) < 0.03:
@@ -67,6 +73,9 @@ def probe(src, outdir):
                 saved.append(p)
                 want.discard(w)
         idx += 1
+    c3.close()
+    if not saved: raise ValueError("no frames")
+    fr.to_image().save(os.path.join(outdir, "tail.png"))
     print("抽帧", " ".join(os.path.basename(p) for p in saved))
 
 

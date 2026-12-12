@@ -1,59 +1,53 @@
-MiniMax H3 分镜模板（15 秒）
+MiniMax H3 · Ref2VA · 15 秒分镜
 
-任务
-把已选的剧本段落拆成可连续剪辑的视频片段。保留关键情节、人物意图、因果和已定对白。把适合用画面或声音交代的叙述转成镜头；确需改编或省略的情节在生成提示词之外交代。
+工作原则
+先读同目录 SKILL.md 和项目定稿。确定「观众看见什么才相信这场戏发生了」。沿用定稿剧本和已确认画风，TPS 使用低饱和写实日剧风。一次生成整段，靠内部切点管理信息。机位说清能拍到的内容，避免把不可见的动作写进胸像镜头。
+用两次有因果关系的变化组织长段。中部必须出现观众能辨认的新信息。前半段建立预期，后半段让选择发生变化。可用 311、328、345 或 362 帧，若有 15 秒硬上限则用 345 帧或在后期剪至 360 帧。
 
-时长与镜头
-默认 15 秒。优先容纳有因果关系的两个节拍，例如提问与反应、尝试与结果。先从 2–5 镜安排；适合连续表演时可用单镜，明确需要插入道具或视角变化时再增加切镜。把多出来的时间留给人物准备、动作完成和反应停顿。
-先扣除停顿、口型和关键动作时间，再用有效发声窗口估算台词。中文常速可按约 4 字/秒起估，数字、语气、换气以实际读一遍的时间为准。参考值可随角色和场面调节。台词超时可缩短经允许的叙述、跨镜保留整句声音，或把情节拆段。
-片段长度以导入界面的实际帧数 ÷ 帧率为准。首镜从片头开始，后续切点使用 mm:ss.mmm，并按实际时长递增。段尾给关键动作的结果留出可剪的画面。
+编写次序
+1. 按段号登记来源、上段实拍末态、画左与画右、持物手、要留下的最后姿态。镜头若独立就说明断开原因。构图图、人物图和道具图分别标用途。每段需要多少图就挂多少图，避免带入无关人物。
+2. 先为每句口播写出起止帧，再放入视线和动作。普通问答试留 0.3–0.8 秒，思考给 1–1.5 秒。听者只在触发词出现后反应。嘴部放松到开口，收音后合嘴。旁白与画内人物的嘴分开处理。时长不够先调整切点或段长。
+3. 选择最少的有效镜头。每镜记录「起始画面 → 触发 → 可见动作 → 结束画面」。持续动作可跨切点，切后从动作进行处继续。音效只起一次。文字、钟表、通知与精确跳时另列后期说明。
+4. H3 输入从 subject_definitions 到 non_diegetic_music。标题、剪辑时码、验收问题留在正文外。首镜 At 00:00.000；其余镜头严格递增，不能超过片长。固定 S 编号跟人走。按本段首次出声排序挂 <Audio N>，音色只供参考。无对白移除音色。图片、音频、视频各自从 1 编号。纯文生或强制首尾帧须另用相应工作流。
 
-安排动作与连戏
-- 画风取项目当前定稿，开头用一句英文写明媒介、光色和材质。统一匹配所挂资产和当前段落，具体景别、光线、运镜写给确实需要的镜头。
-- 每镜先交代一个主要任务。按「何事触发、角色在做什么、动作如何落定」写。给视线、重心、表情转变或二人反应留出时间，优先写当前景别里真正看得见的变化。
-- 先定机位、人物朝向和道具在哪只手，再写运动。用前镜末态与后镜开态核对站位、视线、动作、物件、光向和时间。闪回、时间跳变或有意越轴时交代明确的剪辑信号。
-- 对话按人物关系选固定双人镜、过肩或反应镜。重要停顿可以留给呼吸、听声或判断。只在信息、视角或情绪有变化时安排切镜、运镜或特效。
-- 必须精确可读的时间、屏幕文字，或必须等某物完全离场后才出现的效果，优先在后期制作。生成段交付稳定的干净底片，后期说明单列触发条件。
+以下为原创演示。可替换场景、映射名、人物、台词和时间。此例为最终导入版；保存到本项目分镜源文件时，脚本按 (S编号) 自动补音色标签。
 
-模式与参考
-- 挂角色、场景、道具、音频或视频参考时，优先按项目工作流使用 Ref2VA 六段。纯文生、首帧或首尾帧模式应按实际所选工作流用三段，即 integrated_multimodal_description、overall_soundscape、non_diegetic_music。需要精确首尾构图时先核对模式能力；全参考模式里的构图图按参考来用。
-- 图片、视频、音频各自按挂载顺序从 1 编号。角色或场景图在 <Subject N> 定义中引用对应 <Picture N>，并注明控制外貌、服装或场景布局。只有图片本身承担构图、关键帧或分镜参考时，才独立写一行 <Picture N>，标出它对应的镜头。
-- <Subject N> 在本段内一项一义。retention_analysis 按当前镜头写保留范围，外貌、服装、位置和姿势分别按需要绑定。角色音色若挂参考音频，使用 <Audio N> 和该角色固定说话人编号，音频的用途为音色参考。
+示例　没有送出的饮料
 
-对白与声音
-- 说话人编号跟人走，例如同一角色在整段始终用 (S1)，镜号使用 [Shot N]。首次说话前交代角色和可听见的演法，后续沿用编号。画外旁白按 off-screen voiceover 处理；正脸入画且未在说话的角色保持自然闭嘴。
-- 中文对白用 <d>[Chinese] 台词正文</d>，角色编号、语气、动作和时间写在标签外面。每句标注一次。跨镜续念时说明声音连续经过切点。
-- overall_soundscape 写环境底声、动作声和呼吸等非语言声。non_diegetic_music 写供观众听见的配乐，或填 N/A。用一个贯穿段落的底声组织切镜，重要台词时控制音效和配乐的音量。
-
-输出
-给每段一个【视频 N】标题。标题同一行可列参考素材顺序；时长、生成参数和后期项单列为制作信息，提交时只复制对应模式的正文。六段标题与描写用英文，台词保留原语种。以下为 15 秒 Ref2VA 示例，时长和镜数按实际需要调整。
-
-【视频 1】参考图：<Picture 1> 男主｜<Picture 2> 女主｜<Picture 3> 贩卖机角落
+参考图顺序　苏影图鉴、伊织图鉴、车站自动贩卖机角落、aoi桃子果汁。音色顺序　苏影 S1、伊织 S2。
+成片 00:00.000–00:15.083 · 362 帧 / 24 fps · 15.083 秒
+0–107　他伸出饮料，她误会他要离开。两人都看见罐子。
+108–227　看她的反应。她说到「一起」才伸手，罐子还在他手里。
+228–361　回到双人镜交接。她握稳后他才松手，最后一起看向出口。
 
 subject_definitions:
-<Subject 1> is the adult man from <Picture 1>; retain his face and navy coat.
-<Subject 2> is the adult woman from <Picture 2>; retain her face, hair and dark jacket.
-<Subject 3> is the vending-machine corner from <Picture 3>, with the machine behind the actors and the walkway open.
+<Subject 1> is the man from <Picture 1>, on the left holding the peach drink from <Picture 4> in his right hand.
+<Subject 2> is the woman from <Picture 2>, on the right with her left hand free.
+<Subject 3> is the vending alcove from <Picture 3> at dusk.
 
 summary:
-[reference generation] The man offers a warm drink. The woman hesitates, then accepts it.
+[reference generation] A farewell becomes an invitation to walk together.
 
 retention_analysis:
-<Subject 1> (appears in [Shot 1] and [Shot 2]): fully_preserved - keep his face and navy coat.
-<Subject 2> (appears in [Shot 1] and [Shot 2] and [Shot 3]): fully_preserved - keep her face, hairstyle and jacket.
-<Subject 3> (appears in [Shot 1] and [Shot 2]): partially_preserved - keep the machine placement and direction of its light.
+<Subject 1> extends the same can from the left in [Shot 1] and [Shot 3]. His sleeve stays visible in [Shot 2].
+<Subject 2> looks left across all three shots, receiving the drink with her left hand.
+<Subject 3> keeps the glowing vending machine on the right and the exit on the left.
 
 detailed_description:
-Grounded live-action look for this example, with muted color and practical dusk light.
-[Shot 1] Static medium two-shot. <Subject 1> stands at frame left, facing <Subject 2> at frame right. <Subject 3> lights them from behind. The man raises a warm can in his right hand and holds it between them. The woman takes a moment to notice the drink, then meets the man’s gaze. She (S2) asks: <d>[Chinese] 给我的？</d>
-[Shot 2] At 00:05.500, cut to a closer view of both pairs of hands. Keep the can in the man’s right hand until the woman grips it with her right hand. The man (S1) answers off screen: <d>[Chinese] 趁热喝。</d> He releases it after she has a firm grip.
-[Shot 3] At 00:10.500, cut to the woman in a medium close-up. The can remains in her right hand at chest level. She looks at him, her shoulders ease, and she (S2) says: <d>[Chinese] 谢谢。</d> Hold on her expression for a beat.
+Quiet live-action drama with soft reflected vending light. Listening faces stay silent.
+[Shot 1] At 00:00.000, steady waist-up master. He takes one can out of the tray, faces her and offers it. She looks from his hand toward the exit.
+The man (S1) using <Audio 1> as voice reference, gently on camera from 00:01.000 to 00:04.150: <d>[Chinese] 拿着吧，我就送你到这儿。</d>
+[Shot 2] At 00:04.500, cut on her glance to a close view of her face. His sleeve and the top of the can remain low at frame left. She looks back at him, gathering courage.
+The woman (S2) using <Audio 2> as voice reference, tentative on camera from 00:05.350 to 00:09.000: <d>[Chinese] 可是，我想和你一起走回去。</d>
+Only when she says the word for together does her left hand reach toward the can.
+[Shot 3] At 00:09.500, match the reach in the original waist-up view. Her fingers close around the can. He lets go once she has it, glances at the exit and nods.
+The man (S1) using <Audio 1> as voice reference, quietly on camera from 00:11.600 to 00:13.350: <d>[Chinese] 那就一起走吧。</d>
+She holds the can close. They turn toward the exit, still side by side.
 
 overall_soundscape:
-A vending-machine hum and light evening traffic under the dialogue.
+One dispenser clunk at the start. A steady compressor hum bridges both cuts. A single footstep after the answer.
 
 non_diegetic_music:
 N/A
 
-交付前核对
-实际时长和切点一一对应；每个关键动作有清楚的结果；相邻镜头的人、手、道具和机位能接上；说话人编号和参考槽位能对上；实际发声窗口留得够；后期文字和严格时序效果已单列。
+验收　帧 108 与 228 前后检查衣袖、握罐手、罐口朝向。第二次伸手、罐子复制、男方过早松手均需修订。对话之间可缩空白，保留她望向出口和接过饮料的变化。

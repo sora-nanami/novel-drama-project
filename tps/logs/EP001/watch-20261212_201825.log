@@ -1,0 +1,41 @@
+[20:18:25] START
+[20:18:25] RUNNING elapsed=0s running=1 pending=0
+[20:18:55] RUNNING elapsed=30s running=1 pending=0
+[20:19:25] RUNNING elapsed=60s running=1 pending=0
+[20:19:56] RUNNING elapsed=90s running=1 pending=0
+[20:20:26] RUNNING elapsed=120s running=1 pending=0
+[20:20:56] RUNNING elapsed=150s running=1 pending=0
+[20:21:26] RUNNING elapsed=180s running=1 pending=0
+[20:21:56] RUNNING elapsed=210s running=1 pending=0
+[20:22:26] RUNNING elapsed=240s running=1 pending=0
+[20:22:56] RUNNING elapsed=270s running=1 pending=0
+[20:23:26] RUNNING elapsed=300s running=1 pending=0
+[20:23:56] RUNNING elapsed=330s running=1 pending=0
+[20:24:26] RUNNING elapsed=360s running=1 pending=0
+[20:24:56] RUNNING elapsed=390s running=1 pending=0
+[20:25:26] RUNNING elapsed=420s running=1 pending=0
+[20:25:56] RUNNING elapsed=451s running=1 pending=0
+[20:26:26] RUNNING elapsed=481s running=1 pending=0
+[20:26:56] RUNNING elapsed=511s running=1 pending=0
+[20:27:26] RUNNING elapsed=541s running=1 pending=0
+[20:27:56] RUNNING elapsed=571s running=1 pending=0
+[20:28:26] RUNNING elapsed=601s running=1 pending=0
+[20:28:57] RUNNING elapsed=631s running=1 pending=0
+[20:29:27] RUNNING elapsed=661s running=1 pending=0
+[20:29:57] RUNNING elapsed=691s running=1 pending=0
+[20:30:27] RUNNING elapsed=721s running=1 pending=0
+[20:30:57] RUNNING elapsed=751s running=1 pending=0
+[20:31:27] RUNNING elapsed=781s running=1 pending=0
+[20:31:57] RUNNING elapsed=811s running=1 pending=0
+[20:32:27] RUNNING elapsed=841s running=1 pending=0
+[20:32:57] RUNNING elapsed=871s running=1 pending=0
+[20:33:27] RUNNING elapsed=901s running=1 pending=0
+[20:33:57] RUNNING elapsed=931s running=1 pending=0
+[20:34:27] RUNNING elapsed=961s running=1 pending=0
+[20:34:57] RUNNING elapsed=991s running=1 pending=0
+[20:35:27] RUNNING elapsed=1022s running=1 pending=0
+[20:35:57] RUNNING elapsed=1052s running=1 pending=0
+[20:36:27] RUNNING elapsed=1082s running=1 pending=0
+[20:36:57] DONE
+[20:36:59] PROBE
+[20:36:59] FRAMES_DIR

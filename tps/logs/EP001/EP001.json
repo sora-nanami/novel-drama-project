@@ -1,8 +1,12 @@
 {
-  "project": "创伤性青春期综合症（TPS）",
-  "episode": "EP001 别死，算我求你",
+  "project": "TPS",
+  "episode": "EP001",
   "as_of": "2026-12-12",
   "timezone": "Asia/Hong_Kong",
+  "generated": 16,
+  "total": 25,
+  "next_segment": 17,
+  "video_frames": 3612,
   "segments": [
     {
       "segment": 1,
@@ -17,8 +21,11 @@
       "video_seconds": 9.375,
       "container_seconds": 9.417,
       "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
       "log": "watch-20261211_145915.log",
-      "note": "首轮批量任务的共享日志，中止前末条状态为 UNKNOWN。V01 的帧数和时长来自现存原片。"
+      "notes": "开场硬切",
+      "date": "2026-12-12"
     },
     {
       "segment": 2,
@@ -33,12 +40,11 @@
       "video_seconds": 10.125,
       "container_seconds": 10.125,
       "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
       "log": "gen-20261211_175331.log",
-      "canvas": [
-        832,
-        480
-      ],
-      "refine": true
+      "notes": "现版锁屏 17:17",
+      "date": "2026-12-12"
     },
     {
       "segment": 3,
@@ -53,12 +59,11 @@
       "video_seconds": 10.125,
       "container_seconds": 10.125,
       "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
       "log": "gen-20261211_184514.log",
-      "canvas": [
-        832,
-        480
-      ],
-      "refine": false
+      "notes": "咖啡",
+      "date": "2026-12-12"
     },
     {
       "segment": 4,
@@ -73,30 +78,11 @@
       "video_seconds": 10.125,
       "container_seconds": 10.125,
       "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
       "log": "watch-20261211_213250.log",
-      "canvas": [
-        832,
-        480
-      ],
-      "frames": 243,
-      "refine": false,
-      "references": [
-        "noveldrama/tps_suying.png",
-        "noveldrama/tps_scene01.png",
-        "noveldrama/tps_scene06.png",
-        "noveldrama/tps_prop_applemilk.png",
-        "noveldrama/tps_prop_smartphone.png"
-      ],
-      "voice_references": [
-        "noveldrama/tps_suying_voice.wav"
-      ],
-      "status": "completed",
-      "verification": {
-        "visual": "咖啡罐离手后进入垃圾桶，随后切到手机列表并滑动。",
-        "voiceover_complete": true,
-        "voiceover_end_seconds": 9.5,
-        "editor_note": "生成原片中手机边框偏银，列表出现苹果缩略图和失真的文字。剪映保留界面样式，校正目标热搜词条。"
-      }
+      "notes": "校正热搜字样",
+      "date": "2026-12-12"
     },
     {
       "segment": 5,
@@ -111,29 +97,11 @@
       "video_seconds": 8.708333,
       "container_seconds": 8.708333,
       "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
       "log": "watch-20261211_222301.log",
-      "canvas": [
-        832,
-        480
-      ],
-      "frames": 209,
-      "refine": false,
-      "references": [
-        "noveldrama/tps_suying.png",
-        "noveldrama/tps_scene01.png",
-        "noveldrama/tps_prop_paper.png",
-        "noveldrama/tps_prop_smartphone.png"
-      ],
-      "voice_references": [
-        "noveldrama/tps_suying_voice.wav"
-      ],
-      "status": "completed",
-      "verification": {
-        "visual": "点按后从列表进入论文页，后镜苏影露出浅笑。",
-        "voiceover_complete": true,
-        "voiceover_end_seconds": 5.04,
-        "continuity_note": "V4 末尾单手持机、列表带缩略图，V5 开头变为双手持机和偏文字的列表。"
-      }
+      "notes": "检查跨镜手机握法",
+      "date": "2026-12-12"
     },
     {
       "segment": 6,
@@ -148,28 +116,16 @@
       "video_seconds": 10.125,
       "container_seconds": 10.125,
       "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
       "log": "watch-20261212_112516.log",
-      "canvas": [
-        832,
-        480
-      ],
-      "frames": 243,
-      "refine": false,
-      "status": "completed",
-      "verification": {
-        "generated_frames": 243,
-        "padded_frames": 0,
-        "audio_verified_copy": true,
-        "visual_sample_count": 12,
-        "continued_from_v05": true,
-        "gaze_lifts_near_second": 8.0,
-        "mouth_motion": "Slightly parted near the end with no obvious speech articulation in the reviewed frames"
-      }
+      "notes": "保留原旁白",
+      "date": "2026-12-12"
     },
     {
       "segment": 7,
-      "file": "EP001-V07-少女向前-04MP原片.mp4",
-      "sha256": "b9c05a6d81bf4a11c1653803fc431136f020dada895c3eb51a6e23d1da181fb0",
+      "file": "EP001-V07-列车进站-04MP修订版.mp4",
+      "sha256": "0293eec30b9fb2395a094d96af8146f6fc21bd5170450d3a211801028ae075b3",
       "size": [
         832,
         480
@@ -179,29 +135,16 @@
       "video_seconds": 10.125,
       "container_seconds": 10.125,
       "audio": "aac",
-      "log": "watch-20261212_114621.log",
-      "canvas": [
-        832,
-        480
-      ],
-      "frames": 243,
-      "refine": false,
-      "references": [
-        "noveldrama/tps_suying.png",
-        "noveldrama/tps_uniformgirl.png",
-        "noveldrama/tps_scene01.png",
-        "noveldrama/tps_phone_1725.png"
-      ],
-      "voice_references": [
-        "noveldrama/tps_suying_voice.wav"
-      ],
-      "status": "completed",
-      "verification": {
-        "voiceover_complete": true,
-        "voiceover_end_seconds": 5.84,
-        "visual": "17:25 锁屏，伊织提包向左出画，苏影随后低头。",
-        "continuity_note": "站台没有旁白所说的后退人群。手机由双手转为右手持机。"
-      }
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "notes": "采用合成修订版，复核背景乘客",
+      "date": "2026-12-12",
+      "supersedes": [
+        {
+          "file": "EP001-V07-少女向前-04MP原片.mp4",
+          "sha256": "b9c05a6d81bf4a11c1653803fc431136f020dada895c3eb51a6e23d1da181fb0"
+        }
+      ]
     },
     {
       "segment": 8,
@@ -216,66 +159,167 @@
       "video_seconds": 8.708333,
       "container_seconds": 8.708333,
       "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
       "log": "watch-20261212_122212.log",
-      "canvas": [
-        832,
-        480
-      ],
-      "frames": 209,
-      "refine": false,
-      "references": [
-        "noveldrama/tps_suying.png",
-        "noveldrama/tps_uniformgirl.png",
-        "noveldrama/tps_scene01.png",
-        "noveldrama/tps_phone_1717.png"
-      ],
-      "voice_references": [
-        "noveldrama/tps_suying_voice.wav"
-      ],
-      "status": "completed",
-      "verification": {
-        "voiceover_complete": true,
-        "voiceover_end_seconds": 8.14,
-        "visual": "锁屏17:17和两条通知，苏影捂胸后退，伊织在右侧看手机。",
-        "continuity_note": "粉色表情浮在手机上方，末尾两人对视，苏影有张嘴动作。"
-      }
+      "notes": "表情需贴屏",
+      "date": "2026-12-12"
     },
     {
       "segment": 9,
-      "file": "EP001-V09-第二次回溯-04MP原片.mp4",
-      "sha256": "360d968f317c83d07fbb0162b7b233bdf7c1d5a3c802d7a9b7b0746ff4aee82e",
+      "file": "EP001-V09-第二次回溯-04MP修订版.mp4",
+      "sha256": "805a8e6495e9c936460c3b690cfc7f88398f2e4472b355a5558b586b6c56d4d9",
       "size": [
         832,
         480
       ],
       "fps": 24.0,
-      "actual_frames": 174,
-      "video_seconds": 7.25,
+      "actual_frames": 175,
+      "video_seconds": 7.291667,
       "container_seconds": 7.292,
       "audio": "aac",
-      "log": "watch-20261212_124708.log",
-      "canvas": [
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "notes": "采用修订版，复核重复镜头",
+      "date": "2026-12-12",
+      "supersedes": [
+        {
+          "file": "EP001-V09-第二次回溯-04MP原片.mp4",
+          "sha256": "360d968f317c83d07fbb0162b7b233bdf7c1d5a3c802d7a9b7b0746ff4aee82e"
+        }
+      ]
+    },
+    {
+      "segment": 10,
+      "file": "EP001-V10-苏影扶柱-04MP成片.mp4",
+      "sha256": "db025d2039667f32f13a5791ce5e24f03eb73ba273e356f60234adb134a74502",
+      "size": [
         832,
         480
       ],
-      "frames": 175,
-      "refine": false,
-      "references": [
-        "noveldrama/tps_suying.png",
-        "noveldrama/tps_scene01.png",
-        "noveldrama/tps_phone_1725.png",
-        "noveldrama/tps_phone_1717.png"
+      "fps": 24.0,
+      "actual_frames": 243,
+      "video_seconds": 10.125,
+      "container_seconds": 10.125,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "notes": "三镜剪辑版",
+      "date": "2026-12-12"
+    },
+    {
+      "segment": 11,
+      "file": "EP001-V11-初次搭话-04MP原片.mp4",
+      "sha256": "174a32c8e9b614759a2469f6369a1acd1e7442566fd6b484a3acaed17f5a1f22",
+      "size": [
+        832,
+        480
       ],
-      "voice_references": [],
-      "status": "completed",
-      "verification": {
-        "video_frames": 174,
-        "video_duration": 7.25,
-        "audio_duration": 7.292,
-        "visual": "左手持机。第77帧仍为17:25，第78帧反光遮挡，第79帧恢复17:17。",
-        "audio": "约3.2秒起出现连续三声高频提示音，4.2秒后出现第二段声音。切换时低频震动不明显。",
-        "review": "保留原片，视频流比计划短一帧。"
-      }
+      "fps": 24.0,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "log": "watch-20261212_144817.log",
+      "notes": "建议从 3.92 秒接入",
+      "date": "2026-12-12"
+    },
+    {
+      "segment": 12,
+      "file": "EP001-V12-礼貌的答话-04MP原片.mp4",
+      "sha256": "009dd5b3f28fab87d9086f7aee7b7d8344870981ebbc450b75c0e5e28fbfd419",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "log": "watch-20261212_151543.log",
+      "notes": "低头重复，停顿偏长",
+      "date": "2026-12-12"
+    },
+    {
+      "segment": 13,
+      "file": "EP001-V13-说破来意-04MP原片.mp4",
+      "sha256": "6d31bd0b99beecca9539ab0014fc347b22e5730726be7a57cb716267186cd9a5",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "log": "watch-20261212_160250.log",
+      "notes": "口型偏早，提手不清",
+      "date": "2026-12-12"
+    },
+    {
+      "segment": 14,
+      "file": "EP001-V14-他试着说起自己-04MP原片.mp4",
+      "sha256": "7010842ab57398ce93cf2755d850c94dc971932fe5c6710d9532eaace06d52b8",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 209,
+      "video_seconds": 8.708333,
+      "container_seconds": 8.708333,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "log": "watch-20261212_164322.log",
+      "notes": "提前抬眼，开场可缩短",
+      "date": "2026-12-12"
+    },
+    {
+      "segment": 15,
+      "file": "EP001-V15-想结束的是痛苦-04MP原片.mp4",
+      "sha256": "2a8277c3ee2c863c42cd165099eff3286373c6a5b6340003464500f8d70e1bdc",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 209,
+      "video_seconds": 8.708333,
+      "container_seconds": 8.708333,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "log": "watch-20261212_184750.log",
+      "notes": "笑容消退偏早",
+      "date": "2026-12-12"
+    },
+    {
+      "segment": 16,
+      "file": "EP001-V16-痛苦本身-04MP原片.mp4",
+      "sha256": "b337d94b4f99d5d9fc0604249d16a3c5984d899374b61fae3c9af85c2dd5563b",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24.0,
+      "actual_frames": 243,
+      "video_seconds": 10.125,
+      "container_seconds": 10.125,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "needs_edit_review",
+      "log": "watch-20261212_201825.log",
+      "notes": "剪掉开头 6 帧，提示音延续",
+      "date": "2026-12-12"
     }
   ]
 }
