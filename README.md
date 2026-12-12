@@ -1,5 +1,7 @@
 # 小说漫剧项目 · TPS
 
+查看[更新日志](CHANGELOG.md)，了解分镜模板、生成脚本和 WorkBuddy 工作流的版本变化。
+
 从小说到写实短剧。先读 [项目计划](PLAN.md)、[当前进度](tps/logs/EP001/进度.md) 和 [WorkBuddy 执行包](WorkBuddy执行包.md)。[分段清单](tps/logs/EP001/EP001.json) 保存现用版本和校验和，生成完成与终审通过分开记录。
 
 | 工作 | 入口 |
