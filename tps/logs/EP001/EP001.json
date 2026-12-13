@@ -1,12 +1,12 @@
 {
   "project": "TPS",
   "episode": "EP001",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "timezone": "Asia/Hong_Kong",
-  "generated": 16,
+  "generated": 21,
   "total": 25,
-  "next_segment": 17,
-  "video_frames": 3612,
+  "next_segment": 22,
+  "video_frames": 4705,
   "segments": [
     {
       "segment": 1,
@@ -320,6 +320,122 @@
       "log": "watch-20261212_201825.log",
       "notes": "剪掉开头 6 帧，提示音延续",
       "date": "2026-12-12"
+    },
+    {
+      "segment": 17,
+      "file": "EP001-V17-20261212_213122_5ec005-原片.mp4",
+      "sha256": "46c5a5cd3ec0fee2f1c47081ded965b025f6e57bcd10c26c39d246edb3fb98e0",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "采用复拍版。列车靠站开门，伊织留在柱旁。约 4.58 秒切手机，试剪已补 17:26。",
+      "date": "2026-12-12",
+      "supersedes": [
+        {
+          "file": "EP001-V17-20261212_211119_5a99ac-原片.mp4",
+          "sha256": "70772761c6ebae0770ae759314dd509e6acd3419e6c08d3b0b53e00d2528c0ce"
+        }
+      ]
+    },
+    {
+      "segment": 18,
+      "file": "EP001-V18-站台告别-二四版拼接.mp4",
+      "sha256": "21188ea2849aee33c05d7ae2806c4a55c1624687e47227f319aef0e2b5afb43c",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 209,
+      "video_seconds": 8.708333,
+      "container_seconds": 8.708333,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "按用户指定选用第2版站台对白和第4版车内反打，零基帧121切镜。原声切于5.024秒。209帧逐帧核对，两版原文件保留。",
+      "date": "2026-12-13",
+      "supersedes": [
+        {
+          "file": "EP001-V18-20261213_121245_319db7-原片.mp4",
+          "sha256": "7372eec7446d39e54979324c284c7ad6cb6714cfe6b20d91498250e3a8808197"
+        },
+        {
+          "file": "EP001-V18-20261213_122750_9b95c8-原片.mp4",
+          "sha256": "eafd338615b0aacd4680b80214bc5637db6bf18baff31d88b22fad7a663a7fed"
+        },
+        {
+          "file": "EP001-V18-20261213_132258_5963a3-原片.mp4",
+          "sha256": "77f48fc53060decc3190d80a3e68953518bbda91583bde2f90da8b23c37b3200"
+        }
+      ]
+    },
+    {
+      "segment": 19,
+      "file": "EP001-V19-20261213_160911_e08621-原片.mp4",
+      "sha256": "f860273c6b2d6f8d0db01b2a49673277bdd32da5e7bb78bc1abc0f9ac8750924",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 209,
+      "video_seconds": 8.708333,
+      "container_seconds": 8.708333,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "采用第二版。车门合拢后保持关闭，伊织隔窗告别。后期核对旁白与关门时点。",
+      "date": "2026-12-13",
+      "supersedes": [
+        {
+          "file": "EP001-V19-20261213_155205_0b38d4-原片.mp4",
+          "sha256": "7399c380457a8bf9137cfa10126cf75a935cb78facc1abfb6e95dc15d924539b"
+        }
+      ]
+    },
+    {
+      "segment": 20,
+      "file": "EP001-V20-20261213_164855_4daecf-原片.mp4",
+      "sha256": "80e53d60492d048f3efd581626f33699358143c394f54ec186c6c16d3f8a7edf",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "回站预览将车厢画面镜像后贴 17:40。第 166 帧切至 V08 第 57–78 帧，站台与 17:17 同时出现，报时声延续到 V21。",
+      "date": "2026-12-13"
+    },
+    {
+      "segment": 21,
+      "file": "EP001-V21-20261213_171750_28b528-原片.mp4",
+      "sha256": "460563bf3eab9feae1403034465affe59dd9946640e845f5da426921b45a8fab",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "回站预览第 188 帧接伊织，首句旁白后移 19 帧。原片第 131 帧切线路图，预览已标注二号线不到三目町。苏影左手多出黑包，接 V22 时核对手机与持物。",
+      "date": "2026-12-13"
     }
   ]
 }
