@@ -3,10 +3,10 @@
   "episode": "EP001",
   "as_of": "2026-12-13",
   "timezone": "Asia/Hong_Kong",
-  "generated": 21,
+  "generated": 25,
   "total": 25,
-  "next_segment": 22,
-  "video_frames": 4705,
+  "next_segment": null,
+  "video_frames": 5455,
   "segments": [
     {
       "segment": 1,
@@ -435,6 +435,98 @@
       "status": "rendered",
       "review": "accepted",
       "notes": "回站预览第 188 帧接伊织，首句旁白后移 19 帧。原片第 131 帧切线路图，预览已标注二号线不到三目町。苏影左手多出黑包，接 V22 时核对手机与持物。",
+      "date": "2026-12-13"
+    },
+    {
+      "segment": 22,
+      "file": "EP001-V22-20261213_185817_8ab614-原片.mp4",
+      "sha256": "24f58678900c6056887884f9f1fb65a794e764a8896f5ab6f7b9765197ea33f5",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 225,
+      "video_seconds": 9.375,
+      "container_seconds": 9.417,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "站务员先呼唤，钟面为 17:25。苏影收手机入左胸内袋，黑包留柱旁。剪至零基第 201 帧，铃声延续到 V23。",
+      "date": "2026-12-13"
+    },
+    {
+      "segment": 23,
+      "file": "EP001-V23-20261213_193915_995705-原片.mp4",
+      "sha256": "5dab19b86b5089376ea49dbd5bb0f92165810a08dece991874a29201648b8159",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 192,
+      "video_seconds": 8.0,
+      "container_seconds": 8.0,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "采用第二版。左手持物按手机处理，黑包留柱旁。第 105 帧转全景，轨道在左，压短靠近的停顿，第 184 帧接 V24。",
+      "date": "2026-12-13",
+      "supersedes": [
+        {
+          "file": "EP001-V23-20261213_192546_782b60-原片.mp4",
+          "sha256": "6f48625fe681e5045098848530bd3513768460b89c9749a208de37ba0acd9cfc"
+        }
+      ]
+    },
+    {
+      "segment": 24,
+      "file": "EP001-V24-站台救援-首版重剪.mp4",
+      "sha256": "5df868da191772beec099b4a4a5d7f6a7f7a8c089a6e94d7885750fdd14b6d33",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 141,
+      "video_seconds": 5.875,
+      "container_seconds": 5.875,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "第二版落地串脸，改用第一版连续画面及同期声。黑发苏影在后，棕发伊织靠在他肩前。落地半坐，未呈现手臂托后脑。",
+      "date": "2026-12-13",
+      "supersedes": [
+        {
+          "file": "EP001-V24-20261213_201226_4f9db7-原片.mp4",
+          "sha256": "e6856512ed92d5e6fb7f5523006c90da7f277e9350d00358e2d7594e2f2267f2"
+        },
+        {
+          "file": "EP001-V24-20261213_202757_fd7488-原片.mp4",
+          "sha256": "563585979c0036b8550de3422d19e0f843406783b5103eea1257c074ff4e655e"
+        },
+        {
+          "file": "EP001-V24-站台救援-精剪.mp4",
+          "sha256": "23c8798db2c797696b54017f83fb786d73771aae57ff7c1d3a4b57773e99c242"
+        }
+      ]
+    },
+    {
+      "segment": 25,
+      "file": "EP001-V25-20261213_205005_d2e074-原片.mp4",
+      "sha256": "88d0f2668819ceba7657528110a5594a8c25587cf0d833a71e9a073528b84018",
+      "size": [
+        832,
+        480
+      ],
+      "fps": 24,
+      "actual_frames": 192,
+      "video_seconds": 8.0,
+      "container_seconds": 8.0,
+      "audio": "aac",
+      "status": "rendered",
+      "review": "accepted",
+      "notes": "接 V24 首版重剪末帧，两人半坐，未见串脸。伊织约 3.4 秒提前抬眼。苏影两句发声约在 4.17–4.63 秒及 5.58–6.25 秒，口型基本同步。终审核对托肩手臂的位置。",
       "date": "2026-12-13"
     }
   ]

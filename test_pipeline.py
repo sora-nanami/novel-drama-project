@@ -62,7 +62,8 @@ class EpisodeTests(unittest.TestCase):
                 self.assertEqual(cfg['speakers'],{18:['S2'],22:['S3'],23:[],24:[]}.get(n,cfg['speakers']))
                 self.assertEqual(len([v for v in wf.values() if v['class_type']=='MiniMaxH3Director']),1)
             self.assertEqual((g.FRAMES[7],g.CUT_FRAMES[7]),(192,243))
-            self.assertEqual(sum(g.CUT_FRAMES.values()),5548)
+            self.assertEqual((g.FRAMES[24],g.CUT_FRAMES[24]),(226,141))
+            self.assertEqual(sum(g.CUT_FRAMES.values()),5463)
     def test_replay(self):
         for n in range(11,17):
             cfg,_,_=run_seg.prepare(n,True)
